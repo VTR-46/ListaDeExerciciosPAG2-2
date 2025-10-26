@@ -180,6 +180,19 @@ void mediaAnimal(struct animal animalVT[MAX], float especie[MAX], int *qnt, int 
 {
     int total = *qnt;
     int i, k, e = 0, p = 0;
+    float soma = 0;
+    float m;
+
+    for (i = 0; i < total; i++)
+    {
+        soma += animalVT[i].peso;
+
+    }
+
+    m = soma / total;
+
+    printf("MEDIA DE TODOS OS ANIMAIS JUNTOS: %.2f ", m);
+    
 
 
     
